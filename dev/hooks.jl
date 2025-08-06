@@ -25,6 +25,8 @@ Simuleos.sc_call_hook!([
     "scope-1",
     ["store.data"]
 ]) do sc::Simuleos.Scope
+    
+    
     @show sc.vars["it"]
 end
 
