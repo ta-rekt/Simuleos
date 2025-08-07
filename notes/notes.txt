@@ -1,0 +1,10 @@
+# Context
+
+"Context is in everywhere"
+
+
+- (ctx0 + src0) + data0 <<<<<<->>>>>> (ctx1 + src1) + data1 <<<<<<->>>>>> ...
+- (src0) + data0 <<<<<<->>>>>> (src1) + data1 
+
+- gaining IEPs the more flips flips on the data
+
